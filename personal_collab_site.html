@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Let’s Collaborate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f7f9fc;
+      color: #1a1a1a;
+    }
+
+    header, section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      background-color: #ffffff;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 1rem;
+      color: white;
+      background-color: #0066ff;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #004bcc;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .section-content {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .skills, .portfolio-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .skill-card, .portfolio-item {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      min-width: 150px;
+      text-align: center;
+    }
+
+    .portfolio-item img {
+      max-width: 100%;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .portfolio-item img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Lightbox styles */
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 8px;
+    }
+
+    .lightbox:target {
+      display: flex;
+    }
+
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #ffffff;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px 24px;
+      background-color: #0066ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    button:hover {
+      background-color: #004bcc;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Let’s Collaborate</h1>
+    <p>I’m always open to new opportunities, creative partnerships, and meaningful work. Got an idea or project in mind?</p>
+    <a href="#contact" class="cta-button">Start a Conversation</a>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-content">I’m a creative professional who thrives on collaboration and bringing ideas to life. Whether you're a startup founder, creative thinker, or another professional looking to join forces, I'm excited to connect.</p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills & Expertise</h2>
+    <div class="skills">
+      <div class="skill-card">Web Development</div>
+      <div class="skill-card">UI/UX Design</div>
+      <div class="skill-card">Content Creation</div>
+      <div class="skill-card">Digital Marketing</div>
+      <div class="skill-card">Project Management</div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2 class="section-title">Portfolio</h2>
+    <div class="portfolio-gallery">
+      <a href="#img1" class="portfolio-item"><img src="https://via.placeholder.com/300x200" alt="Project 1"><p>Project 1</p></a>
+      <a href="#img2" class="portfolio-item"><img src="https://via.placeholder.com/300x200" alt="Project 2"><p>Project 2</p></a>
+      <a href="#img3" class="portfolio-item"><img src="https://via.placeholder.com/300x200" alt="Project 3"><p>Project 3</p></a>
+    </div>
+  </section>
+
+  <!-- Lightbox Modals -->
+  <div id="img1" class="lightbox"><a href="#portfolio"><img src="https://via.placeholder.com/800x600" alt="Project 1"></a></div>
+  <div id="img2" class="lightbox"><a href="#portfolio"><img src="https://via.placeholder.com/800x600" alt="Project 2"></a></div>
+  <div id="img3" class="lightbox"><a href="#portfolio"><img src="https://via.placeholder.com/800x600" alt="Project 3"></a></div>
+
+  <section id="projects">
+    <h2 class="section-title">Projects & Partnerships</h2>
+    <p class="section-content">From design and strategy to development and content, I’ve worked with diverse collaborators to create meaningful results. Let’s make your next project a success.</p>
+  </section>
+
+  <section id="testimonials">
+    <h2 class="section-title">What People Say</h2>
+    <p class="section-content">"Working together was an incredible experience! Professional, creative, and dedicated." - Happy Client</p>
+  </section>
+
+  <section id="blog">
+    <h2 class="section-title">Latest Articles</h2>
+    <div class="skills">
+      <div class="skill-card"><strong>Post Title 1</strong><br><small>Brief description of the article.</small></div>
+      <div class="skill-card"><strong>Post Title 2</strong><br><small>Brief description of the article.</small></div>
+      <div class="skill-card"><strong>Post Title 3</strong><br><small>Brief description of the article.</small></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-content">Use the form below to reach out, or email me directly at <strong>your@email.com</strong>.</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
